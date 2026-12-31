@@ -5,21 +5,17 @@ description: Keep a project's work queue, a Queue/ folder with open/ and closed/
 
 # Work queue
 
-Planning and building are kept apart. Any number of sessions may plan at the same time,
-because each plan is a file of its own. Building is limited: two sessions that build in one
-project break each other through the same files, compiler, editor or test run.
+**What it does:** every change you think of becomes a small file with your words, the plan and
+how to check it. Planning can go on at any time; building takes one finished plan after another.
 
-What it is for:
+**Useful when**
 
-- **The user keeps their train of thought.** They note the next change while the current
-  one is still compiling. The questions come right then, not in the middle of a build,
-  when they are thinking about something else.
-- **Nothing depends on the memory of a chat.** Request, decisions and open questions are
-  in a file that survives the end of a session and a compacted conversation.
-- **Problems show up on paper.** A conflict with another change or an unclear rule costs
-  a question while planning, and a rebuild later on.
+- a build, compile or single open editor blocks the project, and you already have the next idea
+- questions in the middle of a build would pull you out of what you are thinking about now
+- work goes on over many sessions, and decisions get lost between conversations
+- one session plans while another builds, or several agents each own a separate area
 
-It is too much for a single small change that can be made at once. Then just make it.
+**Not useful for** one small change that can be made right away.
 
 ## Where it lives
 
