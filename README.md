@@ -1,6 +1,6 @@
 # skill-system-design
 
-Three Claude Code skills around one rule: **every thing has exactly one home.**
+Claude Code skills around one rule: **every thing has exactly one home.** Three of them keep designs, workflows and code; `work-queue` keeps the planned changes of a project.
 
 | Thing | Home | Moves between machines by |
 |---|---|---|
@@ -16,6 +16,7 @@ The **catalog** is not a fifth place: `sysdb.py search` is one search over sampl
 | [system-design](skills/system-design/SKILL.md) | The database: store, find, reuse and sync samples and skills; one search over everything |
 | [system-spec](skills/system-spec/SKILL.md) | Writes and validates designs, renders their diagrams, and translates designs to code and code to designs |
 | [chat-harvest](skills/chat-harvest/SKILL.md) | Finds past chat histories, redacts secrets, and distills them into technology-neutral workflows or designs |
+| [work-queue](skills/work-queue/SKILL.md) | Plans changes into a project's `Queue/` folder while something else is being built, then builds them one at a time or by area |
 
 ## Install
 
@@ -25,6 +26,7 @@ cd skill-system-design
 ln -s "$(pwd)/skills/system-design" ~/.claude/skills/system-design
 ln -s "$(pwd)/skills/system-spec"   ~/.claude/skills/system-spec
 ln -s "$(pwd)/skills/chat-harvest"  ~/.claude/skills/chat-harvest
+ln -s "$(pwd)/skills/work-queue"    ~/.claude/skills/work-queue
 cp .env.example .env
 ```
 
